@@ -1,0 +1,11 @@
+@nilmod {
+	name: "IntelTexturePatch";
+	description: "A mod that fixes broken textures on Intel integrated graphics in 1.2.5.";
+	authors: "H1ggsK";
+	version: "${version}";
+}
+
+entrypoints {
+	/* premain is the only entrypoint defined by NilLoader itself. */
+	premain: "com.h1ggsk.inteltexturepatch.IntelTexturePatch";
+}
